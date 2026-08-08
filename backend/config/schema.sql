@@ -1,0 +1,70 @@
+-- Servio Database Schema
+
+-- 1. Users Table
+CREATE TABLE IF NOT EXISTS users (
+  id VARCHAR(50) PRIMARY KEY,
+  name VARCHAR(255) NOT NULL,
+  email VARCHAR(255) UNIQUE NOT NULL,
+  phone VARCHAR(50) NOT NULL,
+  password VARCHAR(255) NOT NULL,
+  role VARCHAR(50) DEFAULT 'customer',
+  "profilePic" TEXT DEFAULT NULL,
+  "walletBalance" NUMERIC DEFAULT 5000,
+  "resetOtp" VARCHAR(50) DEFAULT NULL,
+  "resetOtpExpires" BIGINT DEFAULT NULL,
+  "createdAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 2. Providers Table
+CREATE TABLE IF NOT EXISTS providers (
+  id VARCHAR(50) PRIMARY KEY,
+  "userId" VARCHAR(50) UNIQUE REFERENCES users(id) ON DELETE CASCADE,
+  "serviceType" VARCHAR(100)[] DEFAULT '{}',
+  "isAvailable" BOOLEAN DEFAULT FALSE,
+  location JSONB DEFAULT NULL,
+  rating NUMERIC DEFAULT 4.8,
+  "totalJobs" INTEGER DEFAULT 0,
+  experience INTEGER DEFAULT 0,
+  xp INTEGER DEFAULT 0,
+  level INTEGER DEFAULT 1,
+  badge VARCHAR(50) DEFAULT 'Rookie',
+  reviews JSONB DEFAULT '[]',
+  "lastActive" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  "createdAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 3. Requests Table
+CREATE TABLE IF NOT EXISTS requests (
+  id VARCHAR(50) PRIMARY KEY,
+  "customerId" VARCHAR(50) REFERENCES users(id) ON DELETE SET NULL,
+  "serviceType" VARCHAR(100) NOT NULL,
+  description TEXT,
+  status VARCHAR(50) DEFAULT 'pending',
+  "customerLocation" JSONB DEFAULT NULL,
+  "providerId" VARCHAR(50) DEFAULT NULL,
+  image TEXT DEFAULT NULL,
+  messages JSONB DEFAULT '[]',
+  bids JSONB DEFAULT '[]',
+  "createdAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 4. Transactions Table
+CREATE TABLE IF NOT EXISTS transactions (
+  id VARCHAR(50) PRIMARY KEY,
+  "userId" VARCHAR(50) REFERENCES users(id) ON DELETE CASCADE,
+  type VARCHAR(50) NOT NULL,
+  amount NUMERIC NOT NULL,
+  description TEXT DEFAULT NULL,
+  date TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  "createdAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+  "updatedAt" TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
+
+-- Indices for optimization
+CREATE INDEX IF NOT EXISTS idx_providers_is_available ON providers("isAvailable");
+CREATE INDEX IF NOT EXISTS idx_providers_service_type ON providers USING gin ("serviceType");
+CREATE INDEX IF NOT EXISTS idx_requests_customer_id ON requests("customerId");
+CREATE INDEX IF NOT EXISTS idx_requests_status ON requests(status);

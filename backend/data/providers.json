@@ -1,0 +1,50 @@
+[
+  {
+    "id": "mqg1olp72",
+    "createdAt": "2026-07-01T10:22:29.581Z",
+    "userId": "0b1lvs7t6",
+    "serviceType": [
+      "AC mechanic"
+    ],
+    "isAvailable": false,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        67.0011,
+        24.8607
+      ]
+    },
+    "rating": 4.8,
+    "totalJobs": 0,
+    "lastActive": "2026-07-01T10:22:29.580Z",
+    "updatedAt": "2026-07-01T10:40:20.647Z"
+  },
+  {
+    "id": "jd6tx8nzv",
+    "createdAt": "2026-07-01T12:10:59.555Z",
+    "userId": "42puuw448",
+    "serviceType": [
+      "painter"
+    ],
+    "isAvailable": false,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        71.5249,
+        30.1575
+      ]
+    },
+    "rating": 4.8,
+    "totalJobs": 0,
+    "lastActive": "2026-07-01T12:11:47.931Z",
+    "updatedAt": "2026-07-01T12:51:49.619Z"
+  },
+  {
+    "id": "d363bnkta",
+    "createdAt": "2026-07-03T09:53:00.593Z",
+    "userId": "0lcsd029t",
+    "name": "Verification Provider User",
+    "rating": 5,
+    "isAvailable": true
+  }
+]

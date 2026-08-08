@@ -1,0 +1,140 @@
+[
+  {
+    "id": "afr8kf7j3",
+    "createdAt": "2026-07-01T10:25:41.408Z",
+    "customerId": "0b1lvs7t6",
+    "serviceType": "AC mechanic",
+    "description": "AC thanda nahi kar raha bohot garmi hai, please jaldi aayen",
+    "status": "pending",
+    "customerLocation": {
+      "type": "Point",
+      "coordinates": [
+        67.0782,
+        24.9012
+      ]
+    },
+    "providerId": null
+  },
+  {
+    "id": "jz4iljsu2",
+    "createdAt": "2026-07-01T12:07:20.388Z",
+    "customerId": "029jkwxnq",
+    "serviceType": "painter",
+    "description": "need an urgent painter for my house kitchen painting.",
+    "status": "pending",
+    "customerLocation": {
+      "type": "Point",
+      "coordinates": [
+        71.5249,
+        30.1575
+      ]
+    },
+    "providerId": null,
+    "image": null
+  },
+  {
+    "id": "c5l43hqu9",
+    "createdAt": "2026-07-02T10:46:48.653Z",
+    "customerId": "029jkwxnq",
+    "serviceType": "electrician",
+    "description": "🚨 [SOS EMERGENCY] SHORT CIRCUIT FAULT / ELECTRIC SPARKING - IMMEDIATE RESPONDER NEEDED!",
+    "status": "pending",
+    "customerLocation": {
+      "type": "Point",
+      "coordinates": [
+        67.0782,
+        24.9012
+      ]
+    },
+    "providerId": null,
+    "image": null,
+    "voiceAudio": null,
+    "aiDiagnosis": null,
+    "isEmergency": true,
+    "urgency": "High"
+  },
+  {
+    "id": "nl1qc8ymz",
+    "createdAt": "2026-07-02T10:46:56.970Z",
+    "customerId": "029jkwxnq",
+    "serviceType": "appliance repair",
+    "description": "🚨 [SOS EMERGENCY] APPLIANCE SMOKE / GAS LEAK / THREAT - IMMEDIATE RESPONDER NEEDED!",
+    "status": "pending",
+    "customerLocation": {
+      "type": "Point",
+      "coordinates": [
+        67.0782,
+        24.9012
+      ]
+    },
+    "providerId": null,
+    "image": null,
+    "voiceAudio": null,
+    "aiDiagnosis": null,
+    "isEmergency": true,
+    "urgency": "High"
+  },
+  {
+    "id": "qzspd4uno",
+    "createdAt": "2026-07-02T10:47:02.356Z",
+    "customerId": "029jkwxnq",
+    "serviceType": "plumber",
+    "description": "🚨 [SOS EMERGENCY] PIPE BURST / WATER LEAK FLOODING - IMMEDIATE RESPONDER NEEDED!",
+    "status": "pending",
+    "customerLocation": {
+      "type": "Point",
+      "coordinates": [
+        67.0782,
+        24.9012
+      ]
+    },
+    "providerId": null,
+    "image": null,
+    "voiceAudio": null,
+    "aiDiagnosis": null,
+    "isEmergency": true,
+    "urgency": "High"
+  },
+  {
+    "id": "zvkpxbdd9",
+    "createdAt": "2026-07-02T17:44:41.301Z",
+    "customerId": "u9y1u79ze",
+    "serviceType": "electrician",
+    "description": "Booking quote estimate for: AC Gas Refilling.\nCategories: AC mechanic.\nEstimated duration: 60 mins.\nStandard Market Rate Quote: 4500 PKR.\n\nPlease confirm this request.",
+    "status": "cancelled",
+    "customerLocation": {
+      "type": "Point",
+      "coordinates": [
+        67.0782,
+        24.9012
+      ]
+    },
+    "providerId": null,
+    "image": null,
+    "voiceAudio": null,
+    "aiDiagnosis": null,
+    "isEmergency": false,
+    "urgency": "Normal",
+    "price": 0,
+    "negotiation": {
+      "proposedPrice": 0,
+      "proposedBy": null,
+      "status": "idle"
+    },
+    "partsList": [],
+    "partsTotal": 0,
+    "updatedAt": "2026-07-04T10:59:42.735Z"
+  },
+  {
+    "id": "70zy3hsfu",
+    "createdAt": "2026-07-03T09:53:00.597Z",
+    "customerId": "cwxooodna",
+    "providerId": "d363bnkta",
+    "serviceType": "AC mechanic",
+    "description": "Verification check issue description",
+    "price": 1500,
+    "status": "completed",
+    "isPaid": true,
+    "updatedAt": "2026-07-03T09:53:00.625Z"
+  }
+]
